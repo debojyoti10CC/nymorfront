@@ -5,3 +5,4 @@
 - 2026-12-05 06:00: routine check
 - 2026-12-07 00:00: routine check
 - 2026-12-07 04:00: routine check
+- 2026-12-08 02:00: routine check
